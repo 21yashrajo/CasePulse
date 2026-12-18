@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.env*
+.ipynb_checkpoints/
+raw.csv
+scored.csv
+dist/data.js
+dist/
